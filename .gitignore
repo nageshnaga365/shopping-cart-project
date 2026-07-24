@@ -1,0 +1,18 @@
+# Maven
+target/
+
+# Java
+*.class
+
+# Log files
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+
+# Temporary files
+*.tmp
