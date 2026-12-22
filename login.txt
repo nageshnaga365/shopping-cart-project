@@ -1,0 +1,39 @@
+SHOPPING CART PROJECT - LOGIN MODULE
+
+Project Name: Shopping Cart Application
+Module: User Login
+Version: 1.0
+
+1. LOGIN FUNCTIONALITY
+
+- User should be able to log in.
+- User should enter a valid email address.
+- User should enter a password.
+- System should validate user credentials.
+- Invalid credentials should display an error message.
+- Successful login should redirect to the dashboard.
+
+2. REGISTRATION FUNCTIONALITY
+
+- New users should be able to register.
+- User details should be stored in the database.
+- Email address should be unique.
+- Passwords must be securely hashed.
+
+3. SECURITY
+
+- Never store plain-text passwords.
+- Validate user inputs.
+- Implement secure authentication.
+- Provide logout functionality.
+
+4. TESTING
+
+- Test valid login.
+- Test invalid password.
+- Test invalid email.
+- Test empty fields.
+- Test logout functionality.
+
+Status: Login module documentation created
+
